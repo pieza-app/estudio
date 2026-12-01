@@ -13,10 +13,10 @@
    }
   },
   "ia": {
-   "version": "0.8.0",
+   "version": "0.8.1",
    "archivos": {
     "bin/ia.py": "519ff39d336e358abc696cd500435f4c00a9aac27186d362c98dcfaf597375ee",
-    "escritorio/src/pieza/ia.rs": "a3eee70723c204d592c7d4596c7321d265ca7b3a38af624a9cb91f656ace619e"
+    "escritorio/src/pieza/ia.rs": "369ffaa6ec3df71752ce4d478224486200d181a679a8bed9e2231c7162bbcd43"
    },
    "ficha": {
     "requiere": [
@@ -24,37 +24,6 @@
     ],
     "permisos": {},
     "red": []
-   },
-   "acciones": {
-    "probarIA": {
-     "script": "ia.py",
-     "args": [
-      "probar"
-     ],
-     "entrada": "archivo",
-     "datos": {
-      "ia": {
-       "tipo": "enum",
-       "valores": [
-        "claude",
-        "codex",
-        "gemini"
-       ]
-      }
-     },
-     "responde": "iaProbada",
-     "limite": 150
-    },
-    "listaIA": {
-     "script": "ia.py",
-     "args": [
-      "lista"
-     ],
-     "entrada": null,
-     "datos": {},
-     "responde": "iaLista",
-     "limite": 30
-    }
    }
   },
   "trabajos": {
@@ -273,44 +242,13 @@
    ]
   },
   "github": {
-   "version": "0.3.1",
+   "version": "0.3.2",
    "archivos": {},
    "ficha": {
     "requiere": [],
     "permisos": {},
     "red": []
-   },
-   "generados": {
-    ".claude/settings.json": "3f631db8a31c18e215313f6af051769001c740a97112167593a66b7222e4b936",
-    ".github/ISSUE_TEMPLATE/config.yml": "34d5a0d4ce721c4985e2140babefc5d33eafe65685c8e296c7908fb68c818f82",
-    ".github/ISSUE_TEMPLATE/error.yml": "5cf3d71318edf4829697e9acb6bce76d5963eabb0576e8eb5f979a8ce32e30da",
-    ".github/ISSUE_TEMPLATE/idea.yml": "81bbc2670bd627d7f33e320464642830638017063a0334957bf2fa397ab9c8ce",
-    ".github/dependabot.yml": "206ba4c61cc33e2c74eda7bd70c78418fa47f65f741bf3edc16bfacda77b1ec3",
-    ".github/workflows/pieza-al-dia.yml": "107931ebcd4c9094e85e2f8c2a3c2febc23ba24f1a246193a53ae8b41e09a5a4",
-    ".github/workflows/revisar.yml": "c93a674587fab8d52fd8ca97b4ca8e4a119f88b6546d802846f4a34e30ba0e09",
-    ".github/workflows/wiki.yml": "13441bd3b18bded102eecf9637c87e3f63d0cbf67f796041f442c4afc213eb89",
-    "herramientas/revisar_privacidad.sh": "73aa3a2b66a61b1f9c8d06af8840a9f24725ed4f2156245283b0b94dfae6cfd4"
-   },
-   "una_vez": [
-    ".claude/agents/pieza-privacidad.md",
-    ".claude/agents/pieza-revisor.md",
-    ".github/ISSUE_TEMPLATE/probar.yml",
-    ".github/pull_request_template.md",
-    ".gitignore",
-    "AGENTS.md",
-    "CHANGELOG.md",
-    "CLAUDE.md",
-    "CODE_OF_CONDUCT.md",
-    "CONTRIBUTING.md",
-    "GEMINI.md",
-    "LICENSE",
-    "SECURITY.md",
-    "docs/wiki/Home.md",
-    "docs/wiki/Instalar.md",
-    "docs/wiki/Preguntas-frecuentes.md",
-    "docs/wiki/Primeros-pasos.md",
-    "docs/wiki/_Sidebar.md"
-   ]
+   }
   },
   "red": {
    "version": "0.3.0",
